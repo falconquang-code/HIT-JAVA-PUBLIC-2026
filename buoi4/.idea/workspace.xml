@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="907028db-7d46-407e-81c9-e7b75a514f53" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.9616376332668855E-27" />
+      <entry key="MS500" value="4.555371044443466E-6" />
+      <entry key="S2" value="0.046198825977308365" />
+      <entry key="S5" value="0.2923176913272692" />
+      <entry key="S10" value="0.5432968531307956" />
+      <entry key="S30" value="1.1604899639631046" />
+      <entry key="S60" value="2.0778068608083275" />
+      <entry key="M2" value="3.1177716451489674" />
+      <entry key="M5" value="4.110236481018775" />
+      <entry key="M10" value="4.528433998464571" />
+      <entry key="M15" value="4.679366597749895" />
+      <entry key="M30" value="4.836469469379045" />
+      <entry key="H1" value="4.917414775328387" />
+      <entry key="H2" value="4.9585002979090955" />
+      <entry key="H4" value="4.979198111667636" />
+      <entry key="D1" value="4.996525768620399" />
+      <entry key="W1" value="4.999503503385369" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000003476647177" />
+      <entry key="S10" value="1.0005896310012519" />
+      <entry key="S30" value="1.0838545764848682" />
+      <entry key="S60" value="1.2895765468487876" />
+      <entry key="M2" value="1.5381231707042429" />
+      <entry key="M5" value="1.7804636433998995" />
+      <entry key="M10" value="1.8834385340248068" />
+      <entry key="M15" value="1.9206987615940787" />
+      <entry key="M30" value="1.9595304901846937" />
+      <entry key="H1" value="1.9795562720868536" />
+      <entry key="H2" value="1.9897253518460831" />
+      <entry key="H4" value="1.994849411642829" />
+      <entry key="D1" value="1.9991397205260906" />
+      <entry key="W1" value="1.9998770575970855" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.1681232444001874E-5" />
+      <entry key="MS500" value="0.13889304035163835" />
+      <entry key="S2" value="0.6564006906023736" />
+      <entry key="S5" value="1.112485275751859" />
+      <entry key="S10" value="1.449196440358311" />
+      <entry key="S30" value="2.2084096826785857" />
+      <entry key="S60" value="3.345178442682984" />
+      <entry key="M2" value="4.642254229235898" />
+      <entry key="M5" value="5.884252648991064" />
+      <entry key="M10" value="6.408437861728816" />
+      <entry key="M15" value="6.597724662857203" />
+      <entry key="M30" value="6.794803070197634" />
+      <entry key="H1" value="6.896365757152861" />
+      <entry key="H2" value="6.94792126629243" />
+      <entry key="H4" value="6.973894893587719" />
+      <entry key="D1" value="6.995639989735985" />
+      <entry key="W1" value="6.999376916708815" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Go8w9GYS0BgAbR9PndoXcGi6sq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/HIT-Java-public-2026/buoi4/src/Main.java&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="GroovyScriptRunConfiguration" factoryName="Groovy">
+      <setting name="path" value="" />
+      <setting name="vmparams" value="" />
+      <setting name="params" value="" />
+      <setting name="workDir" value="file://$PROJECT_DIR$" />
+      <setting name="debug" value="false" />
+      <setting name="addClasspath" value="true" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="buoi4" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="buoi4" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="907028db-7d46-407e-81c9-e7b75a514f53" name="Changes" comment="" />
+      <created>1784626798857</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784626798857</updated>
+      <workItem from="1784626801516" duration="334000" />
+      <workItem from="1784627162730" duration="31000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
